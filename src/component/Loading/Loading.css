@@ -1,0 +1,30 @@
+.loading_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+}
+
+.loading{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    animation-name: loading;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    border-radius: 50%;
+    border: 5px solid var(--main_color);
+    border-left-color: transparent;
+    margin-left: auto;
+    margin-top: auto;
+}
+@keyframes loading{
+    0%{
+        transform: rotate(0%);
+    }100%{
+        transform: rotate(1turn)
+    }
+}
